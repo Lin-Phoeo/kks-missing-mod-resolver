@@ -1,0 +1,12 @@
+.venv/
+.venv-build/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+evidence/
+reports/
+*.spec
+.ruff_cache/
+releases/

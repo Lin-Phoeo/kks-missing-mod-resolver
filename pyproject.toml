@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kks-missing-mod-resolver"
+version = "0.5.0"
+description = "KK/KKS 中文模组管理器：依赖检查、下载、备份恢复与操作历史"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Lin-Phoeo"}]
+requires-python = ">=3.12"
+dependencies = ["msgpack>=1.0,<2"]
+
+[project.urls]
+Homepage = "https://github.com/Lin-Phoeo/kks-missing-mod-resolver"
+Repository = "https://github.com/Lin-Phoeo/kks-missing-mod-resolver"
+
+[project.scripts]
+kks-mod-check = "kks_missing_mod_resolver.cli:main"
+kks-mod-manage = "kks_missing_mod_resolver.manage_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
